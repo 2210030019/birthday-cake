@@ -1,0 +1,206 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background-color: rgb(241, 198, 198);
+}
+
+h1 {
+    font-family: "Just Me Again Down Here", cursive;
+    font-size: 50px;
+    font-weight: 600;
+    color: #2f4858;
+    font-style: normal;
+}
+
+.cake {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.candles-lit {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.candle-lit {
+    position: relative;
+    bottom: -11px;
+    height: 25px;
+    width: 13px;
+    border-radius: 60%;
+    background-color: rgba(229, 107, 69, 0.922);
+}
+
+.candle-lit-yellow {
+    position: relative;
+    height: 15px;
+    width: 8px;
+    bottom: -10px;
+    right: -2.5px;
+    border-radius: 60%;
+    background-color: rgba(229, 165, 69, 0.922);
+}
+
+.candles-twik {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    bottom: -7px;
+}
+
+.candle-twik {
+    z-index: 1;
+    height: 5px;
+    width: 2px;
+    border-radius: 40%;
+    background-color: rgb(67, 33, 12);
+}
+
+.candles {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.candle-tops {
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    bottom: -7px;
+    gap: 18px;
+}
+
+.candle-top {
+    height: 25px;
+    width: 10px;
+    background-color: rgb(249, 232, 211);
+    border-radius: 45%;
+}
+
+.candle-bottoms {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+}
+
+.candle-bottom {
+    height: 20px;
+    width: 10px;
+    background-color: rgb(249, 232, 211);
+}
+
+.tier-1 {
+    height: 85px;
+    width: 130px;
+    background-color: rgb(234, 162, 195);
+}
+
+.tier-2 {
+    height: 93px;
+    width: 185px;
+    background-color: rgb(234, 162, 195);
+}
+
+.tier-3 {
+    height: 95px;
+    width: 250px;
+    background-color: rgb(234, 162, 195);
+}
+
+.frosting {
+    z-index: 1;
+    background-color: rgb(245, 205, 225);
+    height: 13px;
+}
+
+.plate {
+    width: 300px;
+    height: 10px;
+    border-radius: 15%;
+    background-color: rgb(184, 183, 183)
+}
+
+.card {
+    height: 90vh;
+    width: 50vw;
+    display: flex;
+    z-index: 2;
+    flex-direction: column;
+    border-radius: 3%;
+    background-color: rgb(235, 225, 225);
+    border: 2px inset rgb(241, 205, 205);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    -webkit-box-shadow: -1px 1px 5px 9px rgba(0, 0, 0, 0.477);
+    -moz-box-shadow: -1px 1px 5px 9px rgba(0, 0, 0, 0.342);
+    box-shadow: -1px 1px 5px 9px rgba(0, 0, 0, 0.299);
+}
+
+@keyframes growOut {
+    from {
+        /* Maintain center position while scaled to 0 */
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+
+    to {
+        /* Full size and visible */
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+.center-out-card {
+    /* Position at the center of the viewport */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    /* Initial centering and scale */
+    transform: translate(-50%, -50%) scale(0);
+
+    /* Apply animation */
+    animation: growOut 0.8s ease-out forwards;
+}
+
+img {
+    width: 20vw;
+}
+
+/* @media screen and (max-height: 1200px) {
+    .img{
+        width: 40vw;
+    }
+
+}     */
+
+@media screen and (max-width: 740px) {
+    .card {
+        height: 70vh;
+        width: 90vw;
+    }
+
+    img {
+        width: 50vw;
+    }
+}
+
+.hidden {
+    display: none;
+}
